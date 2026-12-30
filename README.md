@@ -1,5 +1,7 @@
 # CausalIQ
 
+[![Offline checks](https://github.com/Rahil97-air/CausalIQ/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Rahil97-air/CausalIQ/actions/workflows/checks.yml)
+
 **Which email campaign should we pilot, and who should receive it?** CausalIQ uses a randomized experiment with 64,000 customers to answer the first question and test how much evidence supports the second.
 
 Campaign A increased conversion by **0.681 percentage points** versus no email. That finding alone leaves two decisions open. Does the extra revenue cover the delivery cost? Can a model reliably improve on random outreach?
