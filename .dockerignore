@@ -1,0 +1,8 @@
+*
+!*.py
+!requirements.txt
+!benchmark.json
+!web/
+!web/*
+!data/
+!data/hillstrom.csv.gz
